@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Site build output and caches (static site generator)
+dist/
+build/
+.astro/
+.cache/
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# Environment and secrets: public repository, never commit credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
