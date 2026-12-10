@@ -19,11 +19,16 @@ token could cause.
 | **Manage Roles** | Automatic roles for new members, the role for accepting the rules, level rewards, self-assignable roles, temporary roles. | Welcome, Leveling, Roles |
 | **Create Private Threads** | Opening each ticket as a private thread that only the member and staff can see. | Tickets |
 | **Manage Threads** | Managing the private ticket threads Yui opens (for example creating them as not invitable, so members cannot add others). | Tickets |
+| **Manage Channels** | Creating temporary voice rooms and deleting them once empty. | Voice rooms |
+| **Move Members** | Moving a member into the room made for them. | Voice rooms |
+
+Servers that added Yui before voice rooms existed are listed as missing these two until they are granted. Nothing else
+is affected.
 
 ## What Yui does not ask for
 
 - **Administrator**: never.
-- **Manage Server**, **Manage Channels**, **Manage Webhooks**: not needed by any current feature.
+- **Manage Server**, **Manage Webhooks**: not needed by any current feature.
 - **Mention @everyone, @here and All Roles**: Yui's messages never ping `@everyone`. Other mentions only notify people
   when a feature deliberately allows it, for example the new member in a welcome message, or the staff roles you choose
   for new tickets.
